@@ -159,3 +159,5 @@ html,body{max-width:100%;overflow-x:hidden}
 
 /* v9.55: ningún campo con letra menor a 16px (evita el zoom automático de iPhone) */
 input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not([type=color]),select,textarea{font-size:16px!important}
+
+.ord-mes{border-bottom:1px solid var(--line)}.ord-mes>summary{display:flex;justify-content:space-between;gap:10px;padding:14px 16px;background:#f8fafc;cursor:pointer;font-size:15px;list-style:none}.ord-mes>summary::-webkit-details-marker{display:none}.ord-mes>summary::before{content:'▶';font-size:11px;margin-right:8px;color:var(--muted)}.ord-mes[open]>summary::before{content:'▼'}.ord-mes>summary b{flex:1}.ord-mes>summary span{color:var(--muted);font-size:12px}
